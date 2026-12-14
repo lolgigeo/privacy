@@ -89,6 +89,13 @@
         copy of your address book.
       </p>
       <p>
+        <strong>iOS note-field limitation:</strong> Apple restricts access to the
+        <em>notes</em> field of contacts to apps with a special entitlement, which the App does not
+        have. On iOS the App therefore cannot read or write contact notes; when a duplicate entry is
+        deleted, any notes on that entry are deleted with it and are <strong>not</strong> included
+        in the undo snapshot or VCF backups. On Android, notes are fully supported.
+      </p>
+      <p>
         The App keeps only its own small local records: <strong>Undo snapshots</strong> of the contacts
         you choose to merge or clean, “Not Duplicates” marks, theme settings and cleanup statistics.
         None of these ever leave your device.
