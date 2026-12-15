@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy - Rem2CSV</title>
+  <meta name="description" content="Privacy Policy for Rem2CSV: Export Reminders" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --card: #f9fafb;
+      --border: #e5e7eb;
+      --link: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --text: #e5e7eb;
+        --muted: #9ca3af;
+        --card: #0f172a;
+        --border: #1f2937;
+        --link: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 18px 60px; }
+    header { margin-bottom: 18px; }
+    h1 { font-size: 26px; margin: 0 0 8px 0; }
+    .subtitle { color: var(--muted); font-size: 15px; margin: 0; }
+    h2 { font-size: 18px; margin: 0 0 8px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 14px 0;
+    }
+    ul { margin: 8px 0 0 18px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: rgba(125,125,125,0.15);
+      padding: 2px 6px;
+      border-radius: 8px;
+      font-size: 0.95em;
+    }
+    footer { margin-top: 22px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Privacy Policy — Rem2CSV</h1>
+      <p class="subtitle">
+        Effective date: <strong>December 15, 2026</strong> · Contact: <a href="mailto:damaerguo@gmail.com">damaerguo@gmail.com</a>
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Overview</h2>
+      <p>
+        Rem2CSV is a local tool for exporting and cleaning up the reminders you already have in Apple Reminders.
+        <strong>We do not collect any data.</strong> There is no account, no cloud sync, no analytics, no advertising SDK,
+        and no server. Everything the App does — reading, exporting, scanning for duplicates, merging — happens
+        <strong>locally on your device</strong>. The only network activity ever performed is the App Store purchase itself.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Data the App accesses</h2>
+      <p>The App reads and works with your <strong>Apple Reminders data</strong>, on your device only:</p>
+      <ul>
+        <li><strong>Reminder content</strong> — titles, notes, due dates, completion status, priority, list membership,
+          URLs and locations. This is what gets exported and what the duplicate scanner compares.</li>
+        <li><strong>List names</strong> — so you can pick which lists to export or scan.</li>
+        <li><strong>Export files</strong> — the CSV / Excel / PDF / JSON files the App creates for you.</li>
+      </ul>
+      <p>The App never reads contacts, photos (beyond nothing), location history, health data, or any other app's content.
+        Free tier is read-only: it exports but never modifies your reminders.</p>
+    </section>
+
+    <section class="card">
+      <h2>How the App uses data</h2>
+      <ul>
+        <li><strong>Export</strong> — selected reminders are converted to CSV / Excel / PDF / JSON in memory and handed to
+          the iOS share sheet. The App does not upload anything.</li>
+        <li><strong>Duplicate scan (Pro)</strong> — reminders are compared on your device, group by group. Nothing leaves
+          the device during the scan.</li>
+        <li><strong>Merge (Pro)</strong> — the only write operation the App ever performs on your reminders is
+          <strong>deleting the exact duplicates you reviewed and confirmed, group by group</strong>. Before merging, the
+          App saves a backup file you can keep or share. The App never creates, edits, or re-schedules reminders,
+          and recurring reminders and subtasks are never touched.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Data sharing and transfers</h2>
+      <p>
+        The App does not sell, share, or transfer your data — there is no server to transfer to. The only moments your
+        data leaves the App's own storage are when <strong>you</strong> choose to: exporting a file through the system
+        share sheet, or keeping the merge backup file. Where those files go afterwards is decided entirely by you and
+        governed by the service you choose (AirDrop, iCloud Drive, email, etc.). The App's temporary copies of export
+        files are automatically cleaned up.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Data storage and deletion</h2>
+      <ul>
+        <li><strong>Export and backup files</strong> — written only when you export or merge, via the system share sheet /
+          file picker. Temporary copies inside the App are removed automatically.</li>
+        <li><strong>Settings</strong> — stored in the App's local storage on your device.</li>
+        <li><strong>Deleting the App</strong> removes all of its local data. There is no cloud copy.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>System backups</h2>
+      <p>The App keeps the default system backup behavior on iOS. This means your device's own backup service —
+        <strong>iCloud Backup</strong> — may include a copy of the App's local data (settings). These backups are managed
+        entirely by your Apple account under Apple's own privacy policies and settings. The App cannot reach your backups,
+        does not add or remove anything from them, and never sends your data anywhere itself.</p>
+    </section>
+
+    <section class="card">
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>Reminders access</strong> — required to read your reminders (for export and scanning) and, in the Pro
+          tier, to delete the exact duplicates you confirmed. The permission is requested with an in-app explanation
+          first. Free tier is read-only. If you decline, the App cannot work with your reminders — that is its whole
+          purpose.</li>
+        <li>No other permissions: no camera, no microphone, no location, no contacts, no photos, no tracking, no account.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>In-app purchase</h2>
+      <p><strong>Free tier:</strong> unlimited exports of up to 20 reminders each, in CSV — full reading and export, no
+        account.</p>
+      <p><strong>Rem2CSV Pro</strong> — a one-time purchase (non-consumable, <code>reminders_export_unlock</code>, US$1.99,
+        price shown in your store's local currency): unlimited reminders per export, the duplicate finder with
+        review-before-merge, and Excel / PDF / JSON formats. It is <strong>not a subscription</strong> and never expires.
+        Payments are processed entirely by Apple; the App never sees or stores card details. <strong>Restore
+        Purchases</strong> is available in the App to restore a purchase on a new device.</p>
+    </section>
+
+    <section class="card">
+      <h2>Children's privacy</h2>
+      <p>Rem2CSV is a general-purpose productivity tool, is not directed at children, and does not collect any data —
+        therefore it does not knowingly collect data from children.</p>
+    </section>
+
+    <section class="card">
+      <h2>Changes to this policy</h2>
+      <p>If the App's behavior ever changes, this policy will be updated here and the effective date above will change.
+        Material changes will be described at the top of this page.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Questions about this policy or the App: <a href="mailto:damaerguo@gmail.com">damaerguo@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="padding-top:0;">
+      © 2026 fumo · Rem2CSV processes your reminders locally and never uploads them.
+    </div>
+  </footer>
+</body>
+</html>
